@@ -1,0 +1,12 @@
+{
+    "note": "Placeholder - Replace with actual trained model",
+    "instructions": [
+        "1. Navigate to the ml/ directory",
+        "2. Run: pip install -r requirements.txt",
+        "3. Download ASL dataset from Kaggle to ml/data/asl_alphabet_train/",
+        "4. Run: python collect_landmarks.py",
+        "5. Run: python train_model.py",
+        "6. Run: python convert_to_tfjs.py",
+        "The model.json and weights will be generated here automatically"
+    ]
+}
